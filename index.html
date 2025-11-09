@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pelerinajul – Călătorind cu Dumnezeu (Genially-ready)</title>
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --card: #ffffff;
+      --ink: #1b1f24;
+      --muted: #5b6b7a;
+      --accent: #1f6feb;
+      --accent-2: #c5a655;
+      --radius: 16px;
+    }
+    html, body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Lato", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 980px; margin: 24px auto 64px; padding: 0 16px; }
+    header.hero {
+      background: linear-gradient(135deg, rgba(197,166,85,0.18), rgba(31,111,235,0.12));
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+    .kicker { color: var(--accent-2); letter-spacing: .08em; text-transform: uppercase; font-weight: 700; font-size: 14px; }
+    h1 { font-family: "Playfair Display", Georgia, "Times New Roman", serif; font-size: 34px; line-height: 1.2; margin: 8px 0 6px; }
+    .meta { color: var(--muted); margin-bottom: 8px; }
+    .hero p { font-size: 18px; margin-top: 8px; max-width: 68ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border-radius: var(--radius); padding: 18px; box-shadow: 0 5px 18px rgba(0,0,0,0.05); }
+    h2, h3 { font-family: "Playfair Display", Georgia, "Times New Roman", serif; line-height: 1.25; }
+    h2 { font-size: 26px; margin-top: 28px; }
+    h3 { font-size: 20px; margin-top: 14px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--accent); color: white; text-decoration: none; font-weight: 700; transition: transform .05s ease; }
+    .btn:active { transform: translateY(1px); }
+    .note { color: var(--muted); font-size: 14px; }
+    details { border: 1px solid #e7e8ec; border-radius: 12px; padding: 10px 14px; background: #fff; }
+    details + details { margin-top: 10px; }
+    summary { cursor: pointer; font-weight: 700; color: var(--accent); outline: none; }
+    .badge { display: inline-block; background: rgba(31,111,235,.08); color: var(--accent); border: 1px solid rgba(31,111,235,.25); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+    ul.clean { margin: 8px 0 0 18px; }
+    .hr { height: 1px; background: #eceff3; margin: 18px 0; }
+    .quiz { background: #fff; border-radius: var(--radius); padding: 14px; border: 1px solid #e7e8ec; }
+    .quiz .q { margin-bottom: 12px; }
+    .quiz label { display: block; margin: 6px 0; }
+    .hidden { display: none; }
+    .success { color: #1e7f3c; font-weight: 700; }
+    .error { color: #a61e2a; font-weight: 700; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 14px; text-align: center; }
+    .media-hint { font-size: 13px; color: var(--muted); }
+    .two-col { columns: 2; column-gap: 18px; }
+    @media (max-width: 720px) { .two-col { columns: 1; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="kicker">Religie Ortodoxă · Gimnaziu (14–15 ani)</div>
+      <h1>PELERINAJUL – CĂLĂTORIND CU DUMNEZEU</h1>
+      <div class="meta">Durată: 45–50 min · Competențe: credință · patrimoniu · comuniune · exprimare digitală</div>
+      <p>
+        Pelerinajul este o călătorie a sufletului, un drum al rugăciunii și al întâlnirii cu Dumnezeu în locuri sfinte.
+        Acest material propune explorarea câtorva repere majore ale lumii ortodoxe: Ierusalim, Athos, precum și biserici
+        și mănăstiri reprezentative din Rusia, Georgia, Serbia, Bulgaria și România.
+      </p>
+      <a class="btn" href="#start">Începe călătoria</a>
+    </header>
+
+    <section id="start" class="card">
+      <h2>1. Ce este pelerinajul?</h2>
+      <p>
+        Pelerinajul este o <strong>călătorie spre un loc sfânt</strong>, făcută din credință și dorința de a te apropia de Dumnezeu.
+        Este o formă de rugăciune în mișcare, dar și o ocazie de recunoștință, reflecție și comuniune.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Știai că…</h3>
+          <p>
+            Creștinii au pornit spre <em>Ierusalim</em> încă din primele secole, pentru a cinsti locurile legate de
+            <strong>Pătimirea</strong>, <strong>Moartea</strong> și <strong>Învierea</strong> Domnului Iisus.
+          </p>
+          <p class="note">Sugestie audio: psaltică (fără drepturi restrictive) – fișierul se poate adăuga direct în Genially.</p>
+        </div>
+
+        <div class="card">
+          <h3>Mini-quiz</h3>
+          <div class="quiz" id="quiz1">
+            <div class="q"><strong>Pelerinajul este, în primul rând, o călătorie de…</strong></div>
+            <label><input type="radio" name="q1" value="a" /> distracție</label>
+            <label><input type="radio" name="q1" value="b" /> comerț</label>
+            <label><input type="radio" name="q1" value="c" /> credință</label>
+            <button class="btn" type="button" onclick="checkQ1()">Verifică</button>
+            <div id="q1-resp" class="hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Ierusalim – Inima credinței</h2>
+      <p>
+        <strong>Ierusalimul</strong> este locul unde Domnul Iisus a pătimit, a murit și a înviat.
+        Pelerinii se roagă la <em>Golgota</em>, <em>Grădina Ghetsimani</em> și la <em>Sfântul Mormânt</em>.
+      </p>
+      <details>
+        <summary>Tur virtual (Street View)</summary>
+        <p>
+          Deschide un tur virtual către <a href="https://goo.gl/maps/oyyKXXaY9K9zvPzU6" target="_blank" rel="noopener">Biserica Sfântului Mormânt</a> și observă spațiile de pelerinaj.
+        </p>
+      </details>
+      <div class="hr"></div>
+      <div class="two-col">
+        <p><span class="badge">Activitate</span> Notează trei motive pentru care oamenii aleg să meargă la Ierusalim.</p>
+        <p><span class="badge">Verset</span> „Hristos a înviat din morți, cu moartea pe moarte călcând…”</p>
+      </div>
+      <p class="media-hint">Sugestie imagine: exteriorul/rotonda Sfântului Mormânt (sursă liberă: Pixabay/Unsplash).</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Muntele Athos – „Grădina Maicii Domnului”</h2>
+      <p>
+        <strong>Muntele Athos</strong> este o republică monahală din Grecia, simbol al rugăciunii neîncetate și al vieții ascetice.
+        Tradiția îl numește „Grădina Maicii Domnului”.
+      </p>
+      <details>
+        <summary>Ascultă o rugăciune (psaltică)</summary>
+        <p>Adaugă aici un fișier audio (chant) în editorul Genially.</p>
+      </details>
+      <div class="hr"></div>
+      <p><span class="badge">Reflectă</span> Ce înseamnă pentru tine liniștea? Cum te ajută rugăciunea în „călătoria” ta?</p>
+      <p class="media-hint">Sugestie imagine: panoramă Athos / mănăstire pe stâncă (sursă liberă).</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Locuri sfinte în lumea ortodoxă</h2>
+      <p>Alege țara și deschide descrierea (click pe fiecare rând).</p>
+
+      <details>
+        <summary><strong>Rusia</strong> – Lavra Sf. Treime Serghei / tradiția icoanelor</summary>
+        <ul class="clean">
+          <li>Lavra Sf. Treime Serghei – centru monahal și teologic.</li>
+          <li>Tradiție a icoanelor (ex.: Andrei Rubliov).</li>
+          <li><em>Activitate:</em> identifică elementele unei icoane (cromatică, perspectivă inversă).</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary><strong>Georgia</strong> – Jvari &amp; Svetitskhoveli</summary>
+        <ul class="clean">
+          <li>Mănăstirea Jvari: deasupra confluenței râurilor Kura și Aragvi.</li>
+          <li>Catedrala Svetitskhoveli: legată de tradiția cămășii lui Hristos.</li>
+          <li><em>Provocare:</em> notează de ce sunt importante aceste locuri pentru identitatea georgiană.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary><strong>Serbia</strong> – Mănăstirea Studenica</summary>
+        <ul class="clean">
+          <li>Centru al culturii medievale ortodoxe sârbe.</li>
+          <li>Arhitectură și frescă de excepție.</li>
+          <li><em>Observă:</em> culorile predominante și temele iconografice.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary><strong>Bulgaria</strong> – Mănăstirea Rila</summary>
+        <ul class="clean">
+          <li>Important loc de pelerinaj, parte din patrimoniul UNESCO.</li>
+          <li>Reper pentru spiritualitatea bulgară.</li>
+          <li><em>Discuție:</em> de ce mănăstirile devin simboluri naționale?</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary><strong>România</strong> – Putna, Voroneț, Curtea de Argeș, Prislop</summary>
+        <ul class="clean">
+          <li>Putna – „Ierusalimul neamului românesc”.</li>
+          <li>Voroneț – albastrul unic și Judecata de Apoi.</li>
+          <li>Curtea de Argeș – legendă, meșteșug și arhitectură.</li>
+          <li>Prislop – loc de reculegere și rugăciune.</li>
+          <li><em>Task:</em> alege unul și pregătește un mini-argou foto (3 imagini + 3 idei-cheie).</li>
+        </ul>
+      </details>
+
+      <p class="media-hint">Sugestie: în Genially poți transforma fiecare <em>details</em> într-un buton/pop-up cu imagini.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Pelerinajul în viața noastră</h2>
+      <p>
+        Pelerinajul poate însemna și o vizită la biserica din parohie, o faptă bună sau o rugăciune pentru cineva drag.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Idei de reflecție</h3>
+          <ul class="clean">
+            <li>Unde ai vrea să mergi într-un pelerinaj și de ce?</li>
+            <li>Ce ai lua în „rucsacul sufletului” (3 calități)?</li>
+            <li>Ce faptă bună poți face săptămâna aceasta?</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Verset pentru drum</h3>
+          <p><em>„Fericiți sunt cei ce locuiesc în casa Ta, Doamne…”</em> (Psalm 83)</p>
+          <p class="note">Adaugă în Genially un efect de apariție lentă (fade) pe acest citat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>6. Auto-evaluare</h2>
+      <p>Răspunde la întrebările de mai jos (sau conectează un Google Forms în Genially):</p>
+      <ol>
+        <li>Ce reprezintă pelerinajul pentru un creștin ortodox?</li>
+        <li>Care loc sfânt te-a impresionat cel mai mult și de ce?</li>
+        <li>Cum poți trăi o formă de „pelerinaj” în viața de zi cu zi?</li>
+      </ol>
+      <p class="note">Poți transforma această secțiune într-un quiz Genially cu punctaj.</p>
+    </section>
+
+    <section class="card">
+      <h2>Resurse media recomandate</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Imagini (libere)</h3>
+          <ul class="clean">
+            <li>Unsplash · Pixabay (căutări: <em>Jerusalem, Holy Sepulchre, Mount Athos</em>)</li>
+            <li>Orthphoto (fotografie ortodoxă; verifică licențele)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Audio</h3>
+          <ul class="clean">
+            <li>Freesound, Wikimedia Commons (caută „Byzantine chant”)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tururi virtuale</h3>
+          <ul class="clean">
+            <li>Google Maps/Street View: Sfântul Mormânt (<a href="https://goo.gl/maps/oyyKXXaY9K9zvPzU6" target="_blank" rel="noopener">deschide</a>)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Material pregătit pentru import în Genially. Poți copia fiecare secțiune ca „pagina”/„slide” și transforma
+      elementele <em>details</em> în butoane/pop‑up‑uri Genially. Stilul poate fi ajustat în editor.</p>
+    </footer>
+  </div>
+
+  <script>
+    function checkQ1() {
+      const radios = document.querySelectorAll('input[name="q1"]');
+      let val = null;
+      radios.forEach(r => { if (r.checked) val = r.value; });
+      const resp = document.getElementById('q1-resp');
+      if (val === 'c') {
+        resp.textContent = 'Corect! Pelerinajul este o călătorie de credință.';
+        resp.className = 'success';
+      } else if (val === null) {
+        resp.textContent = 'Selectează un răspuns.';
+        resp.className = 'error';
+      } else {
+        resp.textContent = 'Mai încearcă. Gândește-te la motivul spiritual al drumului.';
+        resp.className = 'error';
+      }
+      resp.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
